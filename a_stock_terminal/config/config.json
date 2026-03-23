@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schema.freqtrade.io/schema.json",
+  "max_open_trades": 1,
+  "stake_currency": "CNY",
+  "stake_amount": 10000,
+  "tradable_balance_ratio": 0.99,
+  "fiat_display_currency": "CNY",
+  "timeframe": "1d",
+  "dry_run": true,
+  "dry_run_wallet": 100000,
+  "cancel_open_orders_on_exit": true,
+  "exchange": {
+    "name": "custom_astock",
+    "pair_whitelist": ["000001.SZ"],
+    "pair_blacklist": []
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ],
+  "dataformat_ohlcv": "feather",
+  "dataformat_trades": "feather",
+  "db_url": "sqlite:///a_stock_terminal/data/tradesv3.dryrun.sqlite",
+  "strategy": "MyStrategy",
+  "strategy_path": "a_stock_terminal/strategies",
+  "user_data_dir": "a_stock_terminal/data"
+}
